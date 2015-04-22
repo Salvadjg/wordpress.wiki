@@ -4,7 +4,7 @@ Antes de crear nuestro sitio web debemos tener un hosting y un dominio en nuestr
 
 **El hosting** es la zona donde se almacena nuestro sitio web, es decir, lo podemos comparar como un disco duro de un ordenador pero virtual, el cual lo podemos comprar o adquirir de forma gratuita.
 
-**El dominio** es la dirección que otorgamos a nuestro sitio web, por ejemplo wwww.infoval.es, para entenderlo mejor es como nuestra dirección de correo postal, este también lo podemos adquirir pagando o de forma gratuita.
+**El dominio** es la dirección que otorgamos a nuestro sitio web, por ejemplo wwww.ejemplo.es, para entenderlo mejor es como nuestra dirección de correo postal, este también lo podemos adquirir pagando o de forma gratuita.
 
 Una vez en posesión nuestro hosting y nuestro dominio con permisos de administrador procedemos a instalar nuestro paquete de wordpress.
 
@@ -14,6 +14,6 @@ Para iniciar la instalación de wordpress en nuestro hosting es tan sencillo com
 
 ### Acceder a nuestro wordpress
 
-Una vez instalado el paquete de worpress en nuestro hosting tendremos que dirigirnos a nuestro navegador web (chrome, firefox, explorer...), en la barra de navegación de nuestro navegador web tendremos que introducir la dirección de nuestro dominio por ejemplo www.infoval.es seguido de **/wp-admin**, con esta dirección lo que conseguimos es entrar en nuestro panel de edición y administración de nuestro wordpress, con nuestro usuario y contraseña introducido anteriormente accederemos a nuestro cpanel.
+Una vez instalado el paquete de worpress en nuestro hosting tendremos que dirigirnos a nuestro navegador web (chrome, firefox, explorer...), en la barra de navegación de nuestro navegador web tendremos que introducir la dirección de nuestro dominio por ejemplo www.ejemplo.es seguido de **/wp-admin**, con esta dirección lo que conseguimos es entrar en nuestro panel de edición y administración de nuestro wordpress, con nuestro usuario y contraseña introducido anteriormente accederemos a nuestro cpanel.
 
-**ejemplo: www.infoval.es/wp-admin **
+**ejemplo: www.ejemplo.es/wp-admin **
