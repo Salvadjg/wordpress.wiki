@@ -17,3 +17,20 @@ Para iniciar la instalación de wordpress en nuestro hosting es tan sencillo com
 Una vez instalado el paquete de worpress en nuestro hosting tendremos que dirigirnos a nuestro navegador web (chrome, firefox, explorer...), en la barra de navegación de nuestro navegador web tendremos que introducir la dirección de nuestro dominio por ejemplo www.ejemplo.es seguido de **/wp-admin**, con esta dirección lo que conseguimos es entrar en nuestro panel de edición y administración de nuestro wordpress, con nuestro usuario y contraseña introducido anteriormente accederemos a nuestro cpanel.
 
 **ejemplo: www.ejemplo.es/wp-admin **
+
+![a](http://i.gyazo.com/d177d69016803cbd20e49b8cd1cdf67d.png)
+
+### Edición de nuestro sitio web
+
+Una vez dentro de nuestro panel de administración iremos a :** Ajustes --> Generales**, en este sitio tenemos  todos los datos de nuestro sitio web, idioma, zona horaria, email del administrador.... lo único que tenemos que hacer es ver si todo está correcto, en el caso de que todo este correcto procedemos a la instalación de nuestra plantilla.
+
+Para eso nos dirigimos a **Apariencia --> Temas**, una vez dentro descargamos y instalamos la plantilla deseada.
+
+
+![s](http://i.gyazo.com/4f16016c85f7534de240fe91b2a49d9d.png)
+
+La plantilla con la que vamos a trabajar es: **Vantage**
+
+
+
+ 
