@@ -6,7 +6,7 @@ Antes de crear nuestro sitio web debemos tener un hosting y un dominio en nuestr
 
 **El dominio** es la dirección que otorgamos a nuestro sitio web, por ejemplo wwww.infoval.es, para entenderlo mejor es como nuestra dirección de correo postal, este también lo podemos adquirir pagando o de forma gratuita.
 
-Una vez tengamos en posesión nuestro hosting y nuestro dominio con permisos de administrador procedemos a instalar nuestro paquete de wordpress.
+Una vez en posesión nuestro hosting y nuestro dominio con permisos de administrador procedemos a instalar nuestro paquete de wordpress.
 
 ### Instalación de wordpress en nuestro hosting.
 
