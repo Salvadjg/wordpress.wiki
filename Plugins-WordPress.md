@@ -19,28 +19,28 @@
 
 **Easy CC License** --------proteccion de textos y contenidos
 
-**Simple Wp Sitemap**
+**Simple Wp Sitemap** ------ mapa del sitio con todas sus url's
 
-**WP No Category Base**
+**WP No Category Base**----- desaparece la categoría dentro del url y lo reduce
 
-**WP Super Cache**
+**WP Super Cache** ------ cuando un visitante ya ha visitado nuestra web no s evuelve a descargar y va mas rapido, hay que limpiar la cache cada vez que modificamos algo
 
-**Print Friendly and PDF**
+**Print Friendly and PDF** ------ de las entradas de blog nos crea un pdf
 
-**Jetpack por WordPress.com** nos permite poner facebook y twitter en nuestra web y un avatar en nuestro authorsure
+**Jetpack por WordPress.com** -------- nos permite poner facebook y twitter en nuestra web y un avatar en nuestro authorsure
 
-**Nofollow for external link**
+**Nofollow for external link** 
 
 **Nofollow Internal Links**
 
-**Really Simple CAPTCHA**
+**Really Simple CAPTCHA** --------para contact form DB, para evitar las ara?as automaticas, imagen que aparece al final de rellenar un cuestionario numeros o letras...
 
-**SEO Rank Reporter**
+**SEO Rank Reporter**------------- nos indica las posiciones en google
 
-**UpdraftPlus - Backup/Restore**
+**UpdraftPlus - Backup/Restore** -------- nube, dropbox...
+ 
+**WordPress Related Posts** --------- relacionados que aparecen abajo del articulo
 
-**WordPress Related Posts**
+**Share Buttons by AddToAny** ---------- compartir en nuestro perfil
 
-**Share Buttons by AddToAny**
-
-**Star Snippets - Rich Snippet Vote**
+**Star Snippets - Rich Snippet Vote** ------- estrellitas
