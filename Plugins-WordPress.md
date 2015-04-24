@@ -19,21 +19,21 @@
 
 **Easy CC License** --------proteccion de textos y contenidos
 
-**Simple Wp Sitemap **
+**Simple Wp Sitemap**
 
-**WP No Category Base **
+**WP No Category Base**
 
-**WP Super Cache **
+**WP Super Cache**
 
 **Print Friendly and PDF**
 
-**Jetpack por WordPress.com **
+**Jetpack por WordPress.com** nos permite poner facebook y twitter en nuestra web y un avatar en nuestro authorsure
 
-**Nofollow for external link **
+**Nofollow for external link**
 
-**Nofollow Internal Links **
+**Nofollow Internal Links**
 
-**Really Simple CAPTCHA **
+**Really Simple CAPTCHA**
 
 **SEO Rank Reporter**
 
