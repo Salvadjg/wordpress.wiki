@@ -11,6 +11,8 @@
 
 **Broken Link Checker** ---------------- detecta enlaces rotos
 
+**WpTouch**  -------------  adaptar la web a smartphone
+
 **Contact form 7** ----------------- formulario de contactos
 
 **Contact Form DB** ------------ base de datos de los formularios de contactos
